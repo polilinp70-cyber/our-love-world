@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Love World 💕</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="gate" class="center">
+    <h2>This little love website was made for someone special 💕</h2>
+    <input type="text" id="accessName" placeholder="Enter your boyfriend's name 💌">
+    <button onclick="checkAccess()">Unlock Our Love</button>
+    <p id="errorMsg"></p>
+</div>
+
+<div id="mainContent" style="display:none;">
+  <section class="center">
+    <h2>You, my beautiful girl 💕</h2>
+    <div class="photo-frame">
+        <img src="images/mave.jpg" alt="Mave">
+    </div>
+    <p>You are one of the most beautiful chapter of my life, babe 💗</p>
+</section>
+
+<section class="center">
+    <h2>Your boyfriend 😌💘</h2>
+    <div class="photo-frame">
+        <img src="images/me.jpg" alt="Me">
+    </div>
+    <p>He may not be perfect… but his heart beats only for you 💞</p>
+</section>
+
+<section class="center">
+    <h2>Us Together 🌈💖</h2>
+    <div class="photo-frame rainbow">
+        <img src="images/us.jpg" alt="Us Together">
+    </div>
+    <p>Two hearts. One love. Forever us, babe 💞</p>
+</section>
+
+    <section class="center">
+        <h1>Welcome, babe ☺️💖</h1>
+        <p id="timer"></p>
+    </section>
+
+    <section class="center">
+        <h2>Our Love Quiz 💘</h2>
+        <div id="quizBox"></div>
+        <input type="text" id="quizInput" placeholder="Your answer here babe 💕">
+        <button onclick="checkAnswer()">Submit</button>
+        <p id="quizResponse"></p>
+    </section>
+
+    <section class="center">
+        <h2>Letters I Wrote For You 💌</h2>
+        <div id="letters"></div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
